@@ -8,6 +8,7 @@ export default defineConfig({
     proxy: {
       '/api': {
         target: 'http://localhost:4000',
+        // target: 'https://brassleaf-api.easybizcart.com',
         changeOrigin: true,
       },
     },
